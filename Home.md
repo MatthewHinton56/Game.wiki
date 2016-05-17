@@ -32,5 +32,8 @@ Every 9th floor is a Inn and store, which allows the player to purchase equipmen
 
 ### __Combat Screen__
 
-Eveytime an enemy spawner is traveled
+Every Time an enemy spawner is walked on, a combat screen is generated. on this screen, enemies are located to the left, and heroes to the right. The combat goes by turn, with the fastest hero/enemy attacking first. The player can select attack or defend by using either  the keyboard or the labeled buttons. Enemies are arranged as followed.
+
+| 1 | 4 | 9 |
+| 1 | 4 | 9 |
  
