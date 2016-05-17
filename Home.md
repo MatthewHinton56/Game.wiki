@@ -34,6 +34,21 @@ Every 9th floor is a Inn and store, which allows the player to purchase equipmen
 
 Every Time an enemy spawner is walked on, a combat screen is generated. on this screen, enemies are located to the left, and heroes to the right. The combat goes by turn, with the fastest hero/enemy attacking first. The player can select attack or defend by using either  the keyboard or the labeled buttons. Enemies are arranged as followed.
 
-| 1 | 4 | 9 |
-| 1 | 4 | 9 |
- 
+| 1 | 4 | 7 |
+ ---|---|---
+| 2 | 5 | 8 |
+| 3 | 6 | 9 | 
+
+Using the numbers on the keyboard, select your target. Enemies while attack automatically during their turn.
+When enough damage has been dealt to the enemy, you win, and then receive gold, XP, and return to the overworld.
+
+### __Menu__
+
+The menu can be accessed from the over world, and allows the viewing of stats, inventory,and the equipping of heroes. 
+Each page can accessed by the buttons on the bottom of the page.
+Status displays the stats of the four units, including their stats, health, damage, and armor/weapons.
+Inventory displays a list of items, that can be sorted. It displays the name, type, and price of each item.
+Equip displays the equip screen for each Hero, allowing them to unequip and equip using the buttons. A piece of armor must be selected before using the equip button. 
+### __Scoring__
+
+scoring is calculated by examining player levels, and the floor number. 
